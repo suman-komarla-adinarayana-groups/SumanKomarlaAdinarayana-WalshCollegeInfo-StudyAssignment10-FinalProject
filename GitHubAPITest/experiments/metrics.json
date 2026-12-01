@@ -1,5 +1,5 @@
 {
   "test_model_manual": "resnet50",
   "test_accuracy_manual": 0.942,
-  "test_epoch_manual": 12
+  "test_epoch_manual": 15
 }
