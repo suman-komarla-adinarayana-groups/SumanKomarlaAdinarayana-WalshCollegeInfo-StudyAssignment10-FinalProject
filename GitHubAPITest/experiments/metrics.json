@@ -1,0 +1,5 @@
+{
+  "model": "resnet50",
+  "accuracy": 0.942,
+  "epoch": 10
+}
