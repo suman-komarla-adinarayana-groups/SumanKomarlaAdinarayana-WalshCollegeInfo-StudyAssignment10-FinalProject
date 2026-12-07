@@ -14,5 +14,7 @@ https://colab.research.google.com/
 
 
 AUTHOR:- SUMAN KOMARLA ADINARAYANA [(B.E),(A.G.M.P),(M.B.A),(P.G.P)] 
+
 My Mobile                              :- (+91) 8310697438 / (+91) 9900215587 
+
 My Personal Email-ID            :- <suman.groups@gmail.com> /  <suman.ka@gmail.com>
