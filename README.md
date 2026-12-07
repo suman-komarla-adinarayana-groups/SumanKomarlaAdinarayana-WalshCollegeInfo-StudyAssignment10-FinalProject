@@ -1,5 +1,5 @@
 # SumanKomarlaAdinarayana-WalshCollegeInfo-StudyAssignment10-FinalProject
-SumanKomarlaAdinarayana-WalshCollegeInfo-StudyAssignment10-FinalProject [International Education Information]
+SumanKomarlaAdinarayana-WalshCollegeInfo-StudyAssignment10-FinalProject [India Asia International Education Information]
 
 Proof-Of-Concept / Prototype / (alpha-stage research demonstrator):-TMAIMLCoreSVV (End-To-End Software Development Lifecycle)
 
